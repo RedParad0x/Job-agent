@@ -1,0 +1,18 @@
+# --- Dati personali / segreti: NON committare mai ---
+.env
+config/user_profile.json
+cv/
+output/
+data/*
+!data/.gitkeep
+*.sqlite3
+*.log
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
